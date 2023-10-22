@@ -1,1 +1,1 @@
-Someone has to document this
+SHPLib is a library built by SHP Robotics, integrated into the FTC SDK, that allows command-based and subsystem programming.
