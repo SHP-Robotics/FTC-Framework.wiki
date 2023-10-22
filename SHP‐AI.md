@@ -7,3 +7,5 @@ This is achieved using (you guessed it) AI. The artificial intelligence uses fou
 We cannot actually understand how the AI processes the data into offsets in its hidden layers, but assuming that it predicts the positions of the two cameras, and then performs some subtraction makes this a lot easier to comprehend.
 
 The AI is trained in Unity, using the MLAgents plugin, and the AI is rewarded for how close it's predicted offset is to the real offset. The perfect reward is 0, and so far we have reached -2.5! We are currently running hyperparameter searches, where a computer runs the AI training process on bunch of different parameters for the model, and the learning, and the hyperparameter that has the greatest reward (closest to 0 error) is used to train the AI.
+
+~ William S.
